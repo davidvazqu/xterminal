@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <plist version="1.0"><dict>
-<key>CFBundleName</key><string>Mi Terminal</string>
+<key>CFBundleName</key><string>xterminal</string>
 <key>CFBundleIdentifier</key><string>local.miterminal</string>
-<key>CFBundleExecutable</key><string>MiTerminal</string>
+<key>CFBundleExecutable</key><string>xterminal</string>
 <key>CFBundlePackageType</key><string>APPL</string>
 <key>CFBundleShortVersionString</key><string>1.0</string>
 <key>NSHighResolutionCapable</key><true/>
