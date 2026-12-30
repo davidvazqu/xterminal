@@ -12,7 +12,7 @@ find "$BIN" -maxdepth 1 -name "*.bundle" -exec cp -R {} "$APP/Contents/Resources
 cat > "$APP/Contents/Info.plist" <<PLIST
 <?xml version="1.0" encoding="UTF-8"?>
 <plist version="1.0"><dict>
-<key>CFBundleName</key><string>xterminal</string>
+<key>CFBundleIconFile</key><string>AppIcon</string><key>CFBundleIconFile</key><string>AppIcon</string><key>CFBundleIconFile</key><string>AppIcon</string><key>CFBundleName</key><string>xterminal</string>
 <key>CFBundleIdentifier</key><string>local.miterminal</string>
 <key>CFBundleExecutable</key><string>xterminal</string>
 <key>CFBundlePackageType</key><string>APPL</string>
@@ -20,6 +20,6 @@ cat > "$APP/Contents/Info.plist" <<PLIST
 <key>NSHighResolutionCapable</key><true/>
 </dict></plist>
 PLIST
-codesign --force --sign - "$APP"
+cp AppIcon.icns "$APP/Contents/Resources/"; codesign --force --sign - "$APP"
 echo "Listo: $PWD/$APP"
 open "$APP"
