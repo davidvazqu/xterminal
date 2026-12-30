@@ -1,54 +1,57 @@
 xterminal
 
-Terminal nativa para macOS, escrita en Swift con AppKit y SwiftTerm, con un tema azul futurista.
+A native terminal for macOS, written in Swift with AppKit and SwiftTerm. It ships with a futuristic blue theme by default, though you can change it to whatever you like.
 
-Características
-Ejecuta tu shell (normalmente zsh) como sesión de inicio
-Paleta azul de 16 colores y fondo transparente
-Varias ventanas, cada una con su propio shell
-Desplazamiento automático al seleccionar texto más allá del borde
-Requisitos
-macOS 13 o posterior
-Command Line Tools de Apple (xcode-select --install) o Xcode
-Swift 5.9 o posterior
-Conexión a internet en la primera compilación
-Instalación
+What you get
 
-Desde la carpeta del proyecto:
+Runs your shell (usually zsh) as a login session
+16-color blue palette and a transparent background
+Multiple windows, each with its own shell
+Auto-scroll while you select text
+What you need
+
+macOS 13 or later
+Apple Command Line Tools (xcode-select --install) or Xcode
+Swift 5.9 or later
+An internet connection the first time you build (SwiftPM downloads SwiftTerm; after that it's cached)
+Installation
+
+From the project folder:
 
 bash
 bash build.sh
-
-El script compila el proyecto, crea xterminal.app y lo abre. Para instalarlo:
+The script builds the project, creates xterminal.app, and opens it. If you like it and want to keep it around:
 
 bash
 cp -R xterminal.app /Applications/
-Atajos
-Atajo	Acción
-Cmd+N	Nueva ventana
-Cmd+W	Cerrar ventana
-Cmd+C	Copiar
-Cmd+V	Pegar
-Cmd+A	Seleccionar todo
-Cmd+Q	Salir
-Personalización
+Shortcuts
 
-Todo está en Sources/xterminal/main.swift:
+Shortcut	Action
+Cmd+N	New window
+Cmd+W	Close window
+Cmd+C	Copy
+Cmd+V	Paste
+Cmd+A	Select all
+Cmd+Q	Quit
+Customization
 
-Qué cambiar	Dónde
-Colores	fondo, texto, cursor, seleccion y paleta
-Transparencia	withAlphaComponent(0.75) (1.0 es sólido)
-Tamaño de letra	ofSize: 14
-Velocidad de selección	lines: 4 en activarAutoScroll()
+Everything lives in Sources/xterminal/main.swift:
 
-Después de cambiar algo, cierra la app y vuelve a ejecutar bash build.sh.
+What to change	Where
+Colors	fondo, texto, cursor, seleccion, and paleta
+Transparency	withAlphaComponent(0.75) (1.0 is solid)
+Font size	ofSize: 14
+Selection auto-scroll speed	lines: 4 in activarAutoScroll()
+After changing anything, close the app and run bash build.sh again.
 
-Estructura
+Structure
+
+text
 xterminal/
 ├── Package.swift
 ├── build.sh
 ├── README.md
 └── Sources/xterminal/main.swift
-Créditos
+Credits
 
-La emulación de terminal es de SwiftTerm, de Miguel de Icaza.
+Terminal emulation is provided by SwiftTerm, by Miguel de Icaza.
