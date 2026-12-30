@@ -19,10 +19,10 @@ Desde la carpeta del proyecto:
 bash
 bash build.sh
 
-El script compila el proyecto, crea MiTerminal.app y lo abre. Para instalarlo:
+El script compila el proyecto, crea xterminal.app y lo abre. Para instalarlo:
 
 bash
-cp -R MiTerminal.app /Applications/
+cp -R xterminal.app /Applications/
 Atajos
 Atajo	Acción
 Cmd+N	Nueva ventana
@@ -33,7 +33,7 @@ Cmd+A	Seleccionar todo
 Cmd+Q	Salir
 Personalización
 
-Todo está en Sources/MiTerminal/main.swift:
+Todo está en Sources/xterminal/main.swift:
 
 Qué cambiar	Dónde
 Colores	fondo, texto, cursor, seleccion y paleta
@@ -44,11 +44,11 @@ Velocidad de selección	lines: 4 en activarAutoScroll()
 Después de cambiar algo, cierra la app y vuelve a ejecutar bash build.sh.
 
 Estructura
-MiTerminal/
+xterminal/
 ├── Package.swift
 ├── build.sh
 ├── README.md
-└── Sources/MiTerminal/main.swift
+└── Sources/xterminal/main.swift
 Créditos
 
 La emulación de terminal es de SwiftTerm, de Miguel de Icaza.
